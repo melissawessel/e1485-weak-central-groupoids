@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "The possible orders of finite weak central groupoids"
+abstract: "A nonempty finite set with a binary operation satisfying x = (y*x)*(x*(z*y)) (equation E1485 of the Equational Theories Project) has order m^2 or 2m^2 for some positive integer m, and every such order occurs. The repository contains the manuscript, a Lean 4.15.0 formal proof of both directions using only the standard library, and supplementary computational checks."
+authors:
+  - family-names: Wessel
+    given-names: Melissa
+    affiliation: AE Studio
+date-released: 2026-12-18
+version: v1.0.0
+license: CC-BY-4.0
+keywords:
+  - equational theories
+  - magma
+  - weak central groupoid
+  - Lean 4
+  - formal verification

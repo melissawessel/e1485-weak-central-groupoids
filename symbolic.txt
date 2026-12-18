@@ -1,0 +1,9 @@
+{"label":"forward edge","goals":2,"proved":2,"withoutAxiom":0}
+{"label":"reverse edge","goals":2,"proved":2,"withoutAxiom":0}
+{"label":"fiber forward","goals":2,"proved":2,"withoutAxiom":0}
+{"label":"fiber inverse","goals":2,"proved":2,"withoutAxiom":0}
+{"label":"common neighbor","goals":3,"proved":3,"withoutAxiom":0}
+{"label":"first subset","goals":2,"proved":2,"withoutAxiom":0}
+{"label":"second subset","goals":2,"proved":2,"withoutAxiom":0}
+{"label":"intersection forces good","goals":1,"proved":1,"withoutAxiom":0}
+{"label":"exhaustion after maximality","goals":2,"proved":2,"withoutAxiom":0}

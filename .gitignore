@@ -1,0 +1,4 @@
+*.actual
+.lake/
+*.olean
+.DS_Store

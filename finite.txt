@@ -1,0 +1,13 @@
+[1,1]
+[2,2]
+[3,0]
+[4,24]
+{"n":9,"m":3,"Q":3,"bad":0,"extreme":0,"strict":0}
+{"n":16,"m":1,"Q":16,"bad":369,"extreme":108,"strict":113}
+{"n":32,"m":1,"Q":32,"bad":2101,"extreme":405,"strict":821}
+{"n":36,"m":3,"Q":12,"bad":729,"extreme":486,"strict":81}
+{"n":128,"m":2,"Q":64,"bad":33616,"extreme":6480,"strict":13136}
+{"switchedBits":1,"n":8,"m":2,"Q":4,"bad":16,"extreme":16,"strict":0,"twoStepCounts":[0,1,2]}
+{"switchedBits":2,"n":16,"m":2,"Q":8,"bad":144,"extreme":96,"strict":16,"twoStepCounts":[0,1,2]}
+{"switchedBits":3,"n":32,"m":2,"Q":16,"bad":976,"extreme":432,"strict":208,"twoStepCounts":[0,1,2]}
+{"switchedBits":4,"n":64,"m":2,"Q":32,"bad":5904,"extreme":1728,"strict":1808,"twoStepCounts":[0,1,2]}

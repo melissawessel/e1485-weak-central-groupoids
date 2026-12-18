@@ -1,0 +1,13 @@
+{
+  "title": "The possible orders of finite weak central groupoids",
+  "upload_type": "software",
+  "description": "<p>A nonempty finite set with a binary operation satisfying x = (y⋆x)⋆(x⋆(z⋆y)) (equation E1485 of the Equational Theories Project) has order m² or 2m² for some positive integer m, and every such order occurs.</p><p>The record contains the manuscript (paper.md), a Lean 4.15.0 formal proof of both directions that uses only the standard library (E1485.lean), and supplementary computational checks with their expected outputs.</p><p>Status: candidate result. The main theorem is machine-checked in Lean. The paper has not been refereed by a human mathematician, and the appendix on full rows is not formalized.</p>",
+  "creators": [
+    {"name": "Wessel, Melissa", "affiliation": "AE Studio"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["equational theories", "magma", "weak central groupoid", "Lean 4", "formal verification"],
+  "related_identifiers": [
+    {"identifier": "https://teorth.github.io/equational_theories/", "relation": "isSupplementTo", "resource_type": "other"}
+  ]
+}
