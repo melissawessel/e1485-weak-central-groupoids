@@ -1,10 +1,12 @@
 # E1485 · The possible orders of finite weak central groupoids
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25396097.svg)](https://doi.org/10.5281/zenodo.25396097)
+
 > **Status (18 Dec 2026).** This is a candidate result. Lean 4.15.0 checks the main theorem (`E1485.order_fin`, `E1485.order_iff`) with only the axioms `propext`, `Classical.choice` and `Quot.sound`. No human mathematician has refereed the paper yet. The appendix that classifies full rows is not formalized. An Indago claim-by-claim audit is in progress.
 
 The theorem answers the order question for equation E1485 posed by the [Equational Theories Project](https://teorth.github.io/equational_theories/). A nonempty finite magma satisfying x = (y⋆x)⋆(x⋆(z⋆y)) has order m² or 2m², and every such order occurs.
 
-To cite this work, use [CITATION.cff](CITATION.cff) (GitHub's "Cite this repository" button). The paper is under CC BY 4.0 and the code is under MIT. See [LICENSE](LICENSE).
+To cite this work, use the concept DOI [10.5281/zenodo.25396097](https://doi.org/10.5281/zenodo.25396097), which always resolves to the latest version (v1.0.0 is [10.5281/zenodo.25396098](https://doi.org/10.5281/zenodo.25396098)), or [CITATION.cff](CITATION.cff) (GitHub's "Cite this repository" button). The paper is under CC BY 4.0 and the code is under MIT. See [LICENSE](LICENSE).
 
 [paper.md](paper.md) is the manuscript. The formal proof is [E1485.lean](E1485.lean). It uses only the Lean 4.15.0 standard library. The computations are supplementary and are never imported by Lean.
 

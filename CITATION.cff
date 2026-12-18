@@ -10,6 +10,8 @@ authors:
 date-released: 2026-12-18
 version: v1.0.0
 license: CC-BY-4.0
+doi: 10.5281/zenodo.25396097
+repository-code: "https://github.com/melissawessel/e1485-weak-central-groupoids"
 keywords:
   - equational theories
   - magma
