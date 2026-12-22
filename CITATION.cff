@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: software
 title: "The possible orders of finite weak central groupoids"
-abstract: "A nonempty finite set with a binary operation satisfying x = (y*x)*(x*(z*y)) (equation E1485 of the Equational Theories Project) has order m^2 or 2m^2 for some positive integer m, and every such order occurs. The repository contains the manuscript, a Lean 4.15.0 formal proof of both directions using only the standard library, and supplementary computational checks."
+abstract: "A nonempty finite set with a binary operation satisfying x = (y*x)*(x*(z*y)) (equation E1485 of the Equational Theories Project) has order m^2 or 2m^2 for some positive integer m, and every such order occurs. The repository contains the manuscript, a Lean 4.15.0 formal proof of both directions using only the standard library, and supplementary computational checks. Alex Meiburg proved the theorem first, in September 2026; see the references."
 authors:
   - family-names: Wessel
     given-names: Melissa
@@ -12,6 +12,14 @@ version: v1.0.0
 license: CC-BY-4.0
 doi: 10.5281/zenodo.25396097
 repository-code: "https://github.com/melissawessel/e1485-weak-central-groupoids"
+references:
+  - type: software
+    title: "Weak central groupoid proof (complete finite spectrum of E1485)"
+    authors:
+      - family-names: Meiburg
+        given-names: Alex
+    date-released: 2026-09-21
+    url: "https://github.com/Timeroot/equational_theories/commit/ae4e42129aa5f8a7d8dec220d81b26fe478e803e"
 keywords:
   - equational theories
   - magma

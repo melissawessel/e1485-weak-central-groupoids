@@ -2,9 +2,11 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25396097.svg)](https://doi.org/10.5281/zenodo.25396097)
 
-> **Status (18 Dec 2026).** This is a candidate result. Lean 4.15.0 checks the main theorem (`E1485.order_fin`, `E1485.order_iff`) with only the axioms `propext`, `Classical.choice` and `Quot.sound`. No human mathematician has refereed the paper yet. The appendix that classifies full rows is not formalized. An Indago claim-by-claim audit is in progress.
+> **Prior work.** Alex Meiburg proved this theorem first. [Their Lean proof](https://github.com/Timeroot/equational_theories/blob/ae4e42129aa5f8a7d8dec220d81b26fe478e803e/equational_theories/Spectrum/WeakCentralSpectrum.lean) and [written proof](https://github.com/Timeroot/equational_theories/blob/ae4e42129aa5f8a7d8dec220d81b26fe478e803e/docs/1485_finite_spectrum_theorem.md) are in a [commit dated 21 September 2026 (UTC)](https://github.com/Timeroot/equational_theories/commit/ae4e42129aa5f8a7d8dec220d81b26fe478e803e), about three months before this repository. This is a later proof of the same theorem, and we claim no priority. Version 1.0.0 did not credit Meiburg's work.
+>
+> **Status.** Lean 4.15.0 checks the main theorem (`E1485.order_fin`, `E1485.order_iff`) with only the axioms `propext`, `Classical.choice` and `Quot.sound`. No human mathematician has refereed the paper yet. The appendix that classifies full rows is not formalized. An Indago claim-by-claim audit is in progress.
 
-The theorem answers the order question for equation E1485 posed by the [Equational Theories Project](https://teorth.github.io/equational_theories/). A nonempty finite magma satisfying x = (y⋆x)⋆(x⋆(z⋆y)) has order m² or 2m², and every such order occurs.
+The theorem concerns the order question for equation E1485 posed by the [Equational Theories Project](https://teorth.github.io/equational_theories/), which Meiburg's proof had already answered. A nonempty finite magma satisfying x = (y⋆x)⋆(x⋆(z⋆y)) has order m² or 2m², and every such order occurs.
 
 To cite this work, use the concept DOI [10.5281/zenodo.25396097](https://doi.org/10.5281/zenodo.25396097), which always resolves to the latest version (v1.0.0 is [10.5281/zenodo.25396098](https://doi.org/10.5281/zenodo.25396098)), or [CITATION.cff](CITATION.cff) (GitHub's "Cite this repository" button). The paper is under CC BY 4.0 and the code is under MIT. See [LICENSE](LICENSE).
 

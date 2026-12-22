@@ -14,6 +14,8 @@ then |M| = m² or |M| = 2m² for some positive integer m. Every such order occur
 
 Sections 1–3 contain the proof. [E1485.lean](E1485.lean) verifies both directions of the order theorem and the complete list of fiber sizes using Lean 4.15.0 and its standard library. Section 4 gives independent computational checks. The full-row classification in the appendix is a separate mathematical argument and has not been formalized.
 
+**Prior work.** Alex Meiburg proved this theorem first, with a [Lean proof](https://github.com/Timeroot/equational_theories/blob/ae4e42129aa5f8a7d8dec220d81b26fe478e803e/equational_theories/Spectrum/WeakCentralSpectrum.lean) and a [written proof](https://github.com/Timeroot/equational_theories/blob/ae4e42129aa5f8a7d8dec220d81b26fe478e803e/docs/1485_finite_spectrum_theorem.md) in a [commit dated 21 September 2026 (UTC)](https://github.com/Timeroot/equational_theories/commit/ae4e42129aa5f8a7d8dec220d81b26fe478e803e). Both proofs count repeated outputs and show that these counts double. This paper gives a later proof, checked in Lean using only its standard library.
+
 ## 1. Uniformity of the fibers
 
 Following the project’s graph construction, draw a → b when b = a ⋆ t for some t. Equivalently, a = s ⋆ b for some s. Write I(b) for the predecessors of b and O(b) for its successors. Every pair has the path a → a ⋆ c → c. Paths here may repeat vertices. The identity becomes
@@ -165,7 +167,7 @@ The four examples together have 2,272 paths selected by Claim 2. Each gives exac
 
 [Bruno Le Floch, 5 November 2024, 07:15](https://leanprover-community.github.io/archive/stream/458659-Equational/topic/1485.html#:~:text=Here%20is%20another%20conjecture) states the equal-fiber conjecture addressed by Section 1.
 
-The order proof in Sections 1–3 is offered as a proposed solution. The references identify the question and prior tools. I have not established priority for the proof.
+The order theorem is due to Alex Meiburg, whose [Lean proof](https://github.com/Timeroot/equational_theories/blob/ae4e42129aa5f8a7d8dec220d81b26fe478e803e/equational_theories/Spectrum/WeakCentralSpectrum.lean) and [written proof](https://github.com/Timeroot/equational_theories/blob/ae4e42129aa5f8a7d8dec220d81b26fe478e803e/docs/1485_finite_spectrum_theorem.md) predate this paper. Meiburg's [`degree_support` theorem](https://github.com/Timeroot/equational_theories/blob/ae4e42129aa5f8a7d8dec220d81b26fe478e803e/equational_theories/Spectrum/WeakCentral/Halving.lean) also shows that the numbers of distinct outputs in a row are successive doublings of their minimum, which overlaps with the fiber sizes found here. An earlier version of this paper did not cite this work. I claim no priority for the order theorem.
 
 ### Symbolic verification of the identities
 
@@ -189,7 +191,7 @@ U\star V=S\setminus\bigl(\sigma^{-1}(U)\cap\sigma(V)\bigr),\qquad \sigma^5=\math
 
 Conversely, every such operation has a full row and a full column and satisfies E1485. In particular N = 2ᵏ for k = |S|, which is a square for even k and twice a square for odd k. A constant row or column also suffices. The first possible noncommutative example under this hypothesis has 32 elements.
 
-[Boolean algebra axioms, Chapter 7, p. 179](https://www.cs.cmu.edu/~cdm/resources/main-fund.pdf#page=191) records Wolfram’s two Boolean axioms. With commutativity, the other axiom there is E1485. This gives the classical commutative case independently. The project’s five-cycle twist gives the examples. The argument below addresses the converse under the full-row hypothesis.
+[Boolean algebra axioms, Chapter 7, p. 179](https://www.cs.cmu.edu/~cdm/resources/main-fund.pdf#page=191) records Wolfram’s two Boolean axioms. With commutativity, the other axiom there is E1485. This gives the classical commutative case independently. The project’s five-cycle twist gives the examples. Alex Meiburg's [notes of 20 September 2026](https://github.com/Timeroot/equational_theories/blob/430bef6ef2032256bddafd86066c8e4203e021ab/docs/1485_spectrum_research.md#4-classification-of-the-constant-rowcolumn-case) already classify the closely related case of a constant row or column by a different argument. The argument below addresses the converse under the full-row hypothesis.
 
 ### A. A single full row gives a partial order
 
